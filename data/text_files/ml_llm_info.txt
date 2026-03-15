@@ -1,0 +1,10 @@
+
+Machine Learning (ML) is a branch of artificial intelligence that focuses on building systems that can learn patterns from data and make predictions without explicit programming. ML models improve automatically as more data becomes available. It is widely used in industries such as healthcare, banking, marketing, cybersecurity, and autonomous systems.
+
+Supervised learning is one of the most common machine learning approaches. In this method, models are trained using labeled datasets where the input and output pairs are known. Examples include spam detection, credit scoring, and fraud detection. Another type is unsupervised learning, where the algorithm tries to discover patterns in data without labeled outputs. Clustering and dimensionality reduction are common techniques used in unsupervised learning.
+
+Deep learning is a subset of machine learning that uses neural networks with multiple layers to process complex data. These neural networks are inspired by the structure of the human brain and are capable of recognizing patterns in images, speech, and text. Deep learning powers technologies such as image recognition, recommendation systems, and speech assistants.
+
+Large Language Models (LLMs) are advanced deep learning models designed to understand and generate natural language. These models are trained on massive datasets containing books, articles, and internet text. Examples include GPT, LLaMA, Claude, and PaLM. LLMs can perform many tasks such as answering questions, summarizing documents, translating languages, generating code, and assisting in conversations.
+
+Retrieval-Augmented Generation (RAG) is a technique that improves the accuracy of language models by combining them with external knowledge retrieval systems. Instead of relying only on the model’s training data, RAG systems search a knowledge base for relevant information and provide it as context before generating a response. Vector databases like ChromaDB, FAISS, and Pinecone are commonly used in RAG systems to store embeddings and perform similarity search.
